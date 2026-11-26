@@ -1,0 +1,180 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #5b2a86, #c2447a, #ff8a5c, #ffc371);
+}
+
+.page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.theme-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.theme-btn {
+    padding: 12px 28px;
+    border: none;
+    border-radius: 30px;
+    background-color: #2d3441;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.card {
+    width: 100%;
+    max-width: 340px;
+    padding: 32px 26px;
+    border-radius: 28px;
+    background-color: #2d3441;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+    text-align: center;
+}
+
+.avatar {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    border: 4px solid #e07b64;
+    object-fit: cover;
+}
+
+.dark-img {
+    display: inline-block;
+}
+
+.light-img {
+    display: none;
+}
+
+.name {
+    margin: 18px 0 6px;
+    font-size: 26px;
+    color: #ffffff;
+}
+
+.role {
+    margin-bottom: 12px;
+    font-size: 15px;
+    font-weight: bold;
+    color: #e07b64;
+}
+
+.bio {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #94a3b8;
+}
+
+.bio-link {
+    display: block;
+    margin: 18px 0;
+    color: #e07b64;
+    font-weight: bold;
+}
+
+.contact-btn {
+    display: inline-block;
+    padding: 14px 36px;
+    border-radius: 30px;
+    background: linear-gradient(90deg, #7c4464, #e07b64);
+    color: #ffffff;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.social {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.social-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    color: #ffffff;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.github {
+    background-color: #24292e;
+}
+
+.linkedin {
+    background-color: #0a66c2;
+}
+
+.instagram {
+    background-color: #e1306c;
+}
+
+.email {
+    background-color: #ea4335;
+}
+
+body.light-mode {
+    background: linear-gradient(135deg, #fce4ec, #e1bee7, #ffd180, #b3e5fc);
+}
+
+body.light-mode .theme-btn {
+    background-color: #ffffff;
+    color: #2d3441;
+}
+
+body.light-mode .card {
+    background-color: #ffffff;
+    box-shadow: 0 20px 40px rgba(120, 80, 120, 0.2);
+}
+
+body.light-mode .dark-img {
+    display: none;
+}
+
+body.light-mode .light-img {
+    display: inline-block;
+}
+
+body.light-mode .avatar {
+    border-color: #f48fb1;
+}
+
+body.light-mode .name {
+    color: #2d3441;
+}
+
+body.light-mode .role {
+    color: #d81b60;
+}
+
+body.light-mode .bio {
+    color: #6b7280;
+}
+
+body.light-mode .bio-link {
+    color: #d81b60;
+}
+
+body.light-mode .contact-btn {
+    background: linear-gradient(90deg, #f48fb1, #ffb74d);
+}
